@@ -1,0 +1,43 @@
+Package: BrainResectionApp
+Title: Brain Resection Connectivity Analysis
+Version: 1.0.0
+Authors@R:
+    person("Lorenzo", "Ricci", email = "lorenzo.ricci@example.com", role = c("aut", "cre"))
+Description: Analysis pipeline for brain resection connectivity data. Performs
+    statistical analysis (ART ANOVA, PERMANOVA, Rank ANCOVA) and machine learning
+    classification (LOPO cross-validation) to distinguish pathology types based
+    on functional connectivity measures.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Depends:
+    R (>= 4.0.0)
+Imports:
+    ARTool,
+    boot,
+    car,
+    caret,
+    dplyr,
+    e1071,
+    emmeans,
+    ggplot2,
+    ggpubr,
+    lmPerm,
+    MASS,
+    nnet,
+    patchwork,
+    pROC,
+    randomForest,
+    readxl,
+    ROCit,
+    scales,
+    stringr,
+    tidyr,
+    vegan,
+    writexl,
+    xgboost
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

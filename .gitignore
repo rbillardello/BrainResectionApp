@@ -1,0 +1,43 @@
+# R specific
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Package build files
+*.tar.gz
+*.Rcheck/
+
+# Results directory (generated output)
+results/
+
+# Data files (should not be committed)
+data-raw/*.xlsx
+data-raw/*.xls
+data-raw/*.csv
+data/*.rds
+data/*.rda
+
+# Credentials and secrets
+.Renviron
+.secrets/
+credentials*.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
